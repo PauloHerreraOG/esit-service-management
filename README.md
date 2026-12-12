@@ -6,14 +6,6 @@
 
 ¿Qué ocurre si el cliente adelanta el montaje por teléfono y el técnico sigue trabajando con el horario del primer correo? Este proyecto explora cómo reunir los acuerdos de ventas, la preparación de equipos y el seguimiento en campo en una misma **orden de servicio**.
 
-## Cómo explorar el prototipo
-
-1. Descarga el proyecto desde **Code → Download ZIP**, extrae la carpeta y abre [index.html](index.html) en tu navegador.
-2. En **Explora**, elige **Confirmación** y alterna entre **Trabajador** y **Gerencia**. Verás cómo cambia la información que necesita cada persona ante un mismo pedido.
-3. Avanza a **En ejecución** y abre **Ver chat interno** en la vista del trabajador. Amplía las fotos para revisar las evidencias del montaje.
-
-El recorrido incluye **4 perfiles y 5 etapas**. Funciona localmente, sin instalar dependencias ni crear una cuenta.
-
 ## Una decisión de inventario, paso a paso
 
 Grupo Mirador organiza un foro con interpretación español–inglés y transmisión en vivo. El cliente confirma **80 asistentes en sala**. El coordinador recomienda llevar **10 receptores de respaldo**.
