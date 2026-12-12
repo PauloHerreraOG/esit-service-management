@@ -2,11 +2,9 @@
 
 **Prototipo web interactivo** · Paulo Herrera · Ingeniería de Sistemas
 
+`HTML5` · `CSS3` · `JavaScript`
+
 ¿Qué ocurre si el cliente adelanta el montaje por teléfono y el técnico sigue trabajando con el horario del primer correo? Este proyecto explora cómo reunir los acuerdos de ventas, la preparación de equipos y el seguimiento en campo en una misma **orden de servicio**.
-
-![Sala de conferencias con cámara de streaming y cabina de interpretación](sala.webp)
-
-*Foro híbrido en Lima. Ilustración del caso de estudio.*
 
 ## Cómo explorar el prototipo
 
@@ -29,23 +27,19 @@ Grupo Mirador organiza un foro con interpretación español–inglés y transmis
 
 De los 400 receptores del ejemplo, 300 ya están reservados para otros eventos. Con los 90 del foro quedan **10 disponibles**. La asistencia sigue siendo de 80 personas. Al cierre, el almacén debe recibir los 90 equipos que salieron.
 
-| Preparación | Retiro del almacén | Carga del vehículo |
-| :---: | :---: | :---: |
-| ![Revisión de receptores](paso0.webp) | ![Traslado de maletas](paso1.webp) | ![Carga de equipos](paso2.webp) |
-
 ## Mi aporte
 
 Durante mi trabajo técnico en eventos observé cómo los cambios coordinados por llamadas, correos y mensajes podían perderse entre ventas y el personal de campo. En la universidad desarrollé una aplicación de escritorio para registrar órdenes y exportarlas a PDF con **Java Swing, JDBC y MySQL** en Apache NetBeans.
 
 Para esta propuesta web definí qué información necesita cada perfil, diseñé el recorrido desde la primera solicitud hasta la devolución y construí las vistas interactivas con datos ficticios.
 
-## Estructura del proyecto
+## Lenguajes y tecnologías
 
-| Archivo | Función |
-| --- | --- |
-| [index.html](index.html) | Presentación del caso, etapas operativas y vistas ilustrativas. |
-| [styles.css](styles.css) | Diseño adaptable a celular, tableta y escritorio. |
-| [recorrido.js](recorrido.js) | Selección de etapas y perfiles, conversaciones de ejemplo y galería ampliable. |
+| Tecnología | Archivo | Uso en el proyecto |
+| --- | --- | --- |
+| **HTML5** | [index.html](index.html) | Presentación del caso, etapas operativas y vistas ilustrativas. |
+| **CSS3** | [styles.css](styles.css) | Diseño adaptable a celular, tableta y escritorio. |
+| **JavaScript** | [recorrido.js](recorrido.js) | Selección de etapas y perfiles, conversaciones de ejemplo y galería ampliable. |
 
 ## Alcance y próximos pasos
 
@@ -59,4 +53,4 @@ Para validar la propuesta planteo tres pasos.
 
 ---
 
-Caso de estudio académico independiente de **Paulo Herrera**. Referencia de servicios e identidad visual de [ESIT Traducciones](https://esittraducciones.com/). Las imágenes son ilustraciones generadas con IA. Tipografía Varela Round bajo [SIL Open Font License](OFL.txt).
+Caso de estudio académico independiente de **Paulo Herrera**. Referencia de servicios e identidad visual de [ESIT Traducciones](https://esittraducciones.com/). Las ilustraciones de la página web se generaron con IA. Tipografía Varela Round bajo [SIL Open Font License](OFL.txt).
