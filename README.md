@@ -1,5 +1,7 @@
 # ESIT · Gestión de servicios e inventario para eventos
 
+**[Ver la demo interactiva de ESIT](https://pauloherreraog.github.io/esit-service-management/)**
+
 **Prototipo web interactivo** · Paulo Herrera · Ingeniería de Sistemas
 
 `HTML5` · `CSS3` · `JavaScript`
